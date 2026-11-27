@@ -26,4 +26,5 @@ Estudante de Engenharia de Software na Unopar Anhanguera (1º ano concluído), f
 ### Contato
 
 * **LinkedIn:** [linkedin.com/in/jefessson-medeiros](https://www.linkedin.com/in/jefessson-medeiros)
-* **E-mail:** jefessonmedeirosdecarvalho@gmail.com. Minhas redes sociais : Instagram "[Jefessoncarv](https://www.instagram.com/jefessoncarv?stkn=YWI2dXZpbnZhbXFl)", LinkedIn "[Jefesson medeiros](www.linkedin.com/in/jefesson-medeiros-20309b428)".
+* **E-mail:** jefessonmedeirosdecarvalho@gmail.com.
+* **Rede social : Instagram "[Jefessoncarv](https://www.instagram.com/jefessoncarv?stkn=YWI2dXZpbnZhbXFl)".
