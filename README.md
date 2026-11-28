@@ -59,45 +59,6 @@ Aprendo construindo soluções práticas do zero — transformando rotinas e pro
 
 ---
 
-### 📂 Projetos em Destaque
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/jefesssonmedeiros"><strong>📊 monitor_vaga_dados</strong></a>
-      <br><br>
-      Monitoramento e coleta estruturada de oportunidades e dados em Python, focado em organização e acompanhamento contínuo.
-      <br><br>
-      <code>Python</code> <code>Data Monitoring</code> <code>CLI</code>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/jefesssonmedeiros"><strong>🗂️ organizador.py</strong></a>
-      <br><br>
-      Script em Python para automatizar a organização de arquivos em pastas conforme regras e extensões definidas.
-      <br><br>
-      <code>Python</code> <code>Automation</code> <code>File System</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/jefesssonmedeiros"><strong>✅ Gerenciador de Tarefas (main.py)</strong></a>
-      <br><br>
-      Aplicação em linha de comando voltada ao controle de tarefas, lógica de fluxo e organização prática no terminal.
-      <br><br>
-      <code>Python</code> <code>CLI</code> <code>Logic</code>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/jefesssonmedeiros"><strong>🧮 Calculadora-Python &amp; Quiz</strong></a>
-      <br><br>
-      Projetos interativos no terminal desenvolvidos para praticar lógica, estruturas condicionais e interação via CLI.
-      <br><br>
-      <code>Python</code> <code>Terminal</code> <code>Algorithms</code>
-    </td>
-  </tr>
-</table>
-
----
-
 ### 🎓 Formação & Certificações
 
 * 🎓 **Bacharelado em Engenharia de Software** — *Pitágoras Unopar Anhanguera* (2º semestre concluído)
