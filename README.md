@@ -1,4 +1,3 @@
-<!-- Banner Animado Colorido (Typing SVG em Roxo) -->
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=700&lines=Ol%C3%A1%2C+eu+sou+Jefesson+Medeiros!;Engenharia+de+Software+%E2%80%A2+Python+%26+SQL;Dados+%26+Agentes+de+IA" alt="Typing SVG" />
@@ -22,25 +21,6 @@ Aprendo construindo soluções práticas do zero — transformando rotinas e pro
 * 🎯 **Foco Atual:** Engenharia de Software, Python, SQL, Dados e Agentes de IA
 * 💻 **Ambiente de Dev:** Windows 10 + WSL2 (Ubuntu), VS Code, Git Bash e PowerShell
 * 📍 **Base:** Nossa Senhora dos Remédios, PI — Brasil
-
----
-
-### 📊 Estatísticas & Porcentagens (GitHub)
-
-<div align="center">
-
-<table>
-  <tr>
-    <td>
-      <img height="165" src="https://github-readme-stats.vercel.app/api?username=jefesssonmedeiros&show_icons=true&theme=tokyonight&bg_color=0D1117&title_color=A855F7&icon_color=C084FC&text_color=E5E7EB&border_color=7C3AED&hide_border=false" alt="GitHub Stats" />
-    </td>
-    <td>
-      <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jefesssonmedeiros&layout=compact&theme=tokyonight&bg_color=0D1117&title_color=A855F7&text_color=E5E7EB&border_color=7C3AED&hide_border=false" alt="Top Languages" />
-    </td>
-  </tr>
-</table>
-
-</div>
 
 ---
 
@@ -84,18 +64,18 @@ Aprendo construindo soluções práticas do zero — transformando rotinas e pro
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/jefesssonmedeiros/monitor_vaga_dados"><strong>📊 monitor_vaga_dados</strong></a>
+      <a href="https://github.com/jefesssonmedeiros"><strong>📊 monitor_vaga_dados</strong></a>
       <br><br>
       Monitoramento e coleta estruturada de oportunidades e dados em Python, focado em organização e acompanhamento contínuo.
       <br><br>
-      ![Python](https://img.shields.io/badge/Python-7C3AED?style=flat-square) ![Data](https://img.shields.io/badge/Data_Monitoring-9333EA?style=flat-square) ![CLI](https://img.shields.io/badge/CLI-18181B?style=flat-square)
+      <code>Python</code> <code>Data Monitoring</code> <code>CLI</code>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/jefesssonmedeiros"><strong>🗂️ organizador.py</strong></a>
       <br><br>
       Script em Python para automatizar a organização de arquivos em pastas conforme regras e extensões definidas.
       <br><br>
-      ![Python](https://img.shields.io/badge/Python-7C3AED?style=flat-square) ![Automation](https://img.shields.io/badge/Automation-9333EA?style=flat-square) ![OS](https://img.shields.io/badge/File_System-18181B?style=flat-square)
+      <code>Python</code> <code>Automation</code> <code>File System</code>
     </td>
   </tr>
   <tr>
@@ -104,14 +84,14 @@ Aprendo construindo soluções práticas do zero — transformando rotinas e pro
       <br><br>
       Aplicação em linha de comando voltada ao controle de tarefas, lógica de fluxo e organização prática no terminal.
       <br><br>
-      ![Python](https://img.shields.io/badge/Python-7C3AED?style=flat-square) ![CLI](https://img.shields.io/badge/CLI-9333EA?style=flat-square) ![Logic](https://img.shields.io/badge/Logic-18181B?style=flat-square)
+      <code>Python</code> <code>CLI</code> <code>Logic</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/jefesssonmedeiros/Calculadora-Python"><strong>🧮 Calculadora-Python &amp; Quiz</strong></a>
+      <a href="https://github.com/jefesssonmedeiros"><strong>🧮 Calculadora-Python &amp; Quiz</strong></a>
       <br><br>
       Projetos interativos no terminal desenvolvidos para praticar lógica, estruturas condicionais e interação via CLI.
       <br><br>
-      ![Python](https://img.shields.io/badge/Python-7C3AED?style=flat-square) ![Terminal](https://img.shields.io/badge/Terminal-9333EA?style=flat-square) ![Algorithms](https://img.shields.io/badge/Algorithms-18181B?style=flat-square)
+      <code>Python</code> <code>Terminal</code> <code>Algorithms</code>
     </td>
   </tr>
 </table>
